@@ -1,0 +1,22 @@
+{% extends 'mailing/index.html' %}
+ 
+{% block content %}
+<h2>List of forms</h2>
+ 
+{% if post %}
+<ul>
+    {% for i in post %}
+    <li>
+        {{ i.name }} - {{ i.date }}
+        {% if not i.published %}
+        <span style="background-color: orange;">draft</span>
+        {% endif %}
+    </li>
+    {% endfor %}
+</ul>
+{% else %}
+<p>No data available</p>
+{% endif %}
+{% endblock %}
+ 
+ 

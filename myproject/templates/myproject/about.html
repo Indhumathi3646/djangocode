@@ -1,0 +1,14 @@
+{% extends 'myproject/index.html' %}
+
+{% block title %}About{% endblock %}
+
+{% block content %}
+<div class="about">
+    <h2>About Us</h2>
+    <p>
+        This website is built using Django.
+        <br>
+        <a href="{% url 'index' %}">Back to Home</a>
+    </p>
+</div>
+{% endblock %}

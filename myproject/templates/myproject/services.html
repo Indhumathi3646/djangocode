@@ -1,0 +1,15 @@
+{% extends 'myproject/index.html' %}
+
+{% block title %}Services{% endblock %}
+
+{% block content %}
+<div class="services">
+    <h2>Our Services</h2>
+    <ul>
+        <li>Web Development</li>
+        <li>Django Backend</li>
+        <li>Database Design</li>
+    </ul>
+       <a href="{% url 'index' %}">Back to Home</a>
+</div>
+{% endblock %}

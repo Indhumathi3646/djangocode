@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Forgot Password</title>
+    <link rel="stylesheet" href="{% static 'css/login.css' %}">
+</head>
+<body>
+
+<div class="login-box">
+    <h2>Forgot Password</h2>
+
+    {% if messages %}
+        {% for message in messages %}
+            <p style="color:green;">{{ message }}</p>
+        {% endfor %}
+    {% endif %}
+
+    <form method="post">
+        {% csrf_token %}
+
+        <label>Email ID</label>
+        <input type="email" name="email" placeholder="Enter registered email" required>
+
+        <button type="submit">Send Email</button>
+    </form>
+</div>
+
+</body>
+</html>

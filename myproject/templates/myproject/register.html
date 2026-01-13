@@ -1,0 +1,27 @@
+{% extends 'myproject/index.html' %}
+{% block content %}
+
+<div class="register">
+<h1>Registration Form</h1>
+
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+
+    <!-- <label>Username:</label><br>
+    <input type="text" name="username" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" name="password" required><br><br> -->
+
+    <button type="submit">Register</button>
+</form>
+
+<br>
+<a href="{% url 'index' %}">Back to Home</a>
+</div>
+
+{% endblock %}

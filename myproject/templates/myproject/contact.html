@@ -1,0 +1,20 @@
+{% extends 'myproject/index.html' %}
+
+{% block content %}
+<div class="contact">
+   <form method="post">
+        {% csrf_token %}
+        <p>To:<input type="email" name="to_email">
+        
+        </p><br>
+        <p>subject:<input type="text" name="subject">
+        
+        </p><br>
+        <p>message:<textarea name="message"></textarea>
+        
+        </p><br>
+        <button type="submit">submit</button>
+    </form>
+    <a href="{% url 'index' %}">Back to Home</a>
+</div>
+{% endblock %}
